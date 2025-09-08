@@ -1,0 +1,199 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <title>V Nivetha - Portfolio</title>
+  <style>
+    body {
+      font-family: Arial, sans-serif;
+      margin: 0;
+      padding: 0;
+      background: #e3f2fd; /* Light Blue Background */
+      color: #333;
+    }
+
+    header {
+      background: #0d47a1; /* Dark Blue */
+      color: white;
+      padding: 20px;
+      text-align: center;
+    }
+
+    header h1 {
+      margin: 0;
+      font-size: 2.5em;
+    }
+
+    header p {
+      margin-top: 5px;
+      font-size: 1.2em;
+    }
+
+    nav {
+      margin-top: 10px;
+    }
+
+    nav a {
+      color: #fff;
+      margin: 0 15px;
+      text-decoration: none;
+      font-weight: bold;
+    }
+
+    section {
+      padding: 40px;
+      max-width: 900px;
+      margin: auto;
+    }
+
+    h2 {
+      color: #0d47a1;
+    }
+
+    .project, .education, .skill-box {
+      background: #fff;
+      padding: 20px;
+      margin-bottom: 20px;
+      border-left: 5px solid #1976d2;
+      box-shadow: 0 2px 5px rgba(0,0,0,0.1);
+    }
+
+    ul.hobby-list, ul.skill-list {
+      list-style-type: square;
+      padding-left: 20px;
+    }
+
+    ul.hobby-list li, ul.skill-list li {
+      margin-bottom: 8px;
+    }
+
+    footer {
+      text-align: center;
+      padding: 20px;
+      background: #0d47a1;
+      color: white;
+    }
+
+    button {
+      background-color: #1976d2;
+      color: white;
+      padding: 10px 20px;
+      border: none;
+      cursor: pointer;
+      margin-top: 10px;
+    }
+
+    button:hover {
+      background-color: #1565c0;
+    }
+
+    a {
+      color: #0d47a1;
+    }
+  </style>
+</head>
+<body>
+
+  <header>
+    <h1>V Nivetha</h1>
+    <p>BCA Department - Arcot Sri Mahalakshmi Women's College, Villapakkam</p>
+    <nav>
+      <a href="#about">About</a>
+      <a href="#education">Education</a>
+      <a href="#skills">Skills</a>
+      <a href="#hobbies">Hobbies</a>
+      <a href="#projects">Projects</a>
+      <a href="#contact">Contact</a>
+    </nav>
+  </header>
+
+  <section id="about">
+    <h2>About Me</h2>
+    <p>I am V Nivetha, a BCA student at Arcot Sri Mahalakshmi Women's College, Villapakkam. I am passionate about web development and technology. I enjoy learning new skills and building creative projects.</p>
+  </section>
+
+  <section id="education">
+    <h2>Education</h2>
+    <div class="education">
+      <h3>Bachelor of Computer Applications (BCA)</h3>
+      <p>Arcot Sri Mahalakshmi Women's College, Villapakkam</p>
+      <p>Year: 2022 - 2025 (Expected)</p>
+    </div>
+    <div class="education">
+      <h3>Higher Secondary School</h3>
+      <p>Your School Name, Location</p>
+      <p>Year: 2020 - 2022</p>
+    </div>
+  </section>
+
+  <section id="skills">
+    <h2>Skills</h2>
+    <div class="skill-box">
+      <ul class="skill-list">
+        <li>HTML & CSS</li>
+        <li>JavaScript</li>
+        <li>Basic C & C++</li>
+        <li>Python (Beginner)</li>
+        <li>Responsive Web Design</li>
+        <li>MS Office (Word, Excel, PowerPoint)</li>
+      </ul>
+    </div>
+  </section>
+
+  <section id="hobbies">
+    <h2>My Hobbies</h2>
+    <ul class="hobby-list">
+      <li>📖 Reading</li>
+      <li>🎨 Drawing</li>
+      <li>🎤 Singing</li>
+      <li>✍️ Writing</li>
+      <li>👩‍🍳 Cooking</li>
+      <li>🏸 Playing</li>
+    </ul>
+  </section>
+
+  <section id="projects">
+    <h2>My Projects</h2>
+
+    <div class="project">
+      <h3>Personal Portfolio Website</h3>
+      <p>A responsive portfolio website built using HTML, CSS, and JavaScript.</p>
+    </div>
+
+    <div class="project">
+      <h3>Simple Calculator</h3>
+      <p>A basic calculator using JavaScript for performing arithmetic operations.</p>
+    </div>
+
+    <button onclick="showMore()">Show More Projects</button>
+    <div id="moreProjects"></div>
+  </section>
+
+  <section id="contact">
+    <h2>Contact Me</h2>
+    <p>Email: <a href="mailto:your.email@example.com">your.email@example.com</a></p>
+    <p>LinkedIn: <a href="https://linkedin.com/in/yourprofile" target="_blank">linkedin.com/in/yourprofile</a></p>
+  </section>
+
+  <footer>
+    <p>© 2025 V Nivetha. All rights reserved.</p>
+  </footer>
+
+  <script>
+    function showMore() {
+      const container = document.getElementById('moreProjects');
+      container.innerHTML = `
+        <div class="project">
+          <h3>Student Information System</h3>
+          <p>A mini-project for managing student records using HTML, CSS, and JavaScript.</p>
+        </div>
+        <div class="project">
+          <h3>To-Do List App</h3>
+          <p>A simple to-do list application to manage tasks effectively.</p>
+        </div>
+      `;
+    }
+  </script>
+
+</body>
+</html>
